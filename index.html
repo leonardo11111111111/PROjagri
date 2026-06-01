@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROjagri</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+
+    <header>
+        <h1>PROjagri</h1>
+        <p>Monitoramento Inteligente das Condições do Solo</p>
+    </header>
+<section class="apresentacao">
+
+    <p>
+        Bem-vindo ao <span>PROjagri</span>, uma plataforma desenvolvida para auxiliar
+        produtores rurais e agrônomos na
+        <span>análise das condições do solo</span>,
+        fornecendo informações sobre
+        <span>umidade</span>,
+        <span>temperatura</span> e
+        <span>disponibilidade hídrica</span>,
+        contribuindo para decisões mais eficientes no campo.
+    </p>
+
+</section>
+    <main>
+
+        <section class="dashboard">
+
+            <div class="input-card">
+
+                <h2>Dados da Análise</h2>
+<div class="input-group">
+
+    <label>🌾 Cultura Plantada</label>
+
+    <select id="cultura">
+
+        <option value="">Selecione a cultura</option>
+
+        <option value="cana">Cana-de-açúcar</option>
+        <option value="milho">Milho</option>
+        <option value="soja">Soja</option>
+        <option value="aveia">Aveia</option>
+        <option value="tabaco">Tabaco</option>
+        <option value="trigo">Trigo</option>
+
+    </select>
+
+</div>
+                <div class="input-group">
+                    <label>💧 Umidade do Ar (%)</label>
+                    <input type="number" id="umidadeAr">
+                </div>
+
+                <div class="input-group">
+                    <label>🌡️ Temperatura (°C)</label>
+                    <input type="number" id="temperatura">
+                </div>
+
+                <div class="input-group">
+                    <label>🌱 Sensor de Umidade do Solo</label>
+                    <input type="number" id="solo">
+                </div>
+
+                <button onclick="analisarSolo()">
+                    ANALISAR SOLO
+                </button>
+
+            </div>
+
+            <div class="resultado-card" id="resultado">
+
+                <h2 id="status">
+                    Aguardando análise...
+                </h2>
+
+                <div class="metricas">
+
+                    <div class="metrica">
+                        <span>Sensor</span>
+                        <strong id="sensorValor">--</strong>
+                    </div>
+
+                    <div class="metrica">
+                        <span>Temperatura</span>
+                        <strong id="tempValor">--</strong>
+                    </div>
+
+                    <div class="metrica">
+                        <span>Umidade Ar</span>
+                        <strong id="arValor">--</strong>
+                    </div>
+
+                </div>
+
+                <div class="barra">
+                    <div id="barraSolo"></div>
+                </div>
+
+                <div class="recomendacao">
+
+                    <h3>Recomendação Técnica</h3>
+
+                    <p id="textoRecomendacao">
+                        Insira os dados para iniciar a análise.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>
